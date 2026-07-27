@@ -1,0 +1,21 @@
+ticket_id,subject,description,ticket_type,priority
+1,Double charged on my invoice,I was charged twice for my monthly subscription this billing cycle please refund ASAP,billing,high
+2,App keeps crashing on login,The app crashes every time I try to log in it is not working at all,technical,high
+3,Please add dark mode,It would be nice if you could add a dark mode theme to the dashboard,feature_request,normal
+4,Question about refund policy,I want to understand your refund policy before requesting a refund,billing,normal
+5,Website is down,The entire website is down and returning a 500 error this is critical,technical,high
+6,Feature request for calendar sync,Could you add integration with Google Calendar in a future update,feature_request,normal
+7,Payment failed but still charged,My payment failed on checkout but my card was still charged please help,billing,high
+8,Can't reset my password,I clicked reset password but never received the email and cannot login,technical,normal
+9,Suggestion for export to CSV,Please add support for exporting reports to CSV format,feature_request,normal
+10,Invoice shows wrong plan price,My invoice reflects the wrong plan price after I downgraded last month,billing,normal
+11,Application freezes on upload,The app freezes every time I try to upload a file it is very frustrating,technical,normal
+12,Upgrade my subscription plan,I would like to upgrade my plan and want to confirm the new price,billing,normal
+13,Outage affecting all users,We are experiencing a major outage right now impacting all our users immediately,technical,high
+14,Idea for mobile notifications,Just an idea it would be great to get push notifications on mobile,feature_request,normal
+15,Refund not received yet,I requested a refund two weeks ago and still have not received it,billing,normal
+16,Login page won't load,The login page won't load no matter what browser I use,technical,normal
+17,Add support for two factor authentication,Please add two factor authentication support for better account security,feature_request,normal
+18,Charged after cancellation,I cancelled my subscription last week but was still charged this is urgent,billing,high
+19,Error 404 on dashboard,I keep getting a 404 error when trying to access my dashboard,technical,normal
+20,Enhancement for search filters,An enhancement request to improve the search filters on the reports page,feature_request,normal
